@@ -1,0 +1,31 @@
+#images
+{
+    width:100%;
+     height:160px;
+}
+#image img
+{
+    width:150px; 
+    height:150px;
+}
+
+.vb li .active
+{
+background-color: #188dd1;color:white;
+}
+#imge 
+{
+    width:170px; 
+    height:285px;  
+}
+.fflex {
+    flex-direction: row;
+  }
+  .jjuste{
+    display: flex;
+    justify-content: center;
+  }
+  .nex{
+    display: flex;
+    justify-content: center;
+  }
